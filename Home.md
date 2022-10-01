@@ -1,6 +1,6 @@
 # Welcome to the BizDev wiki!
 # BizDev Programming Guide
-* [BizCod](https://github.com/AionNext/BizDev/wiki)
+* [BizCod](https://github.com/AionNext/BizCod/wiki)
 
 * [BizVR](https://github.com/AionNext/BizVR/wiki)
 
