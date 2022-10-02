@@ -1,4 +1,7 @@
 # Welcome to the BizDev wiki!
+![image](https://user-images.githubusercontent.com/75703354/193467190-f3ea3780-2427-428f-be86-f80a2aa976cf.png)
+
+
 # BizDev Programming Guide
 * [BizCod](https://github.com/AionNext/BizCod/wiki)
 
