@@ -10,7 +10,6 @@ BizDev is a suite of products that enable the development of Enterprise Applicat
 
 It is Rexi based and can only run in Rexi environment. For more information about Rexi Operating System please refer to this publication.
 
-
 ```
 define model Bank
     id ID,
