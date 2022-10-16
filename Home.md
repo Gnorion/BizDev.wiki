@@ -1,6 +1,9 @@
 # Welcome to the BizDev wiki!
 ![image](https://user-images.githubusercontent.com/75703354/193467190-f3ea3780-2427-428f-be86-f80a2aa976cf.png)
 
+![image](https://user-images.githubusercontent.com/75703354/196012995-c5cf279c-6bc9-4f15-88e6-e6cc658dde6a.png)
+
+Ontology=BizOnt, Rules=BizVR, Code=BizCod, Knowledge=Data
 
 # BizDev Programming Guide
 * [BizCod](https://github.com/AionNext/BizCod/wiki)
