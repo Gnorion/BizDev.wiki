@@ -1,4 +1,5 @@
 # Welcome to the BizDev wiki!
+![image](https://user-images.githubusercontent.com/116698180/198753406-2a1c4810-7fc4-456f-9195-0faa91e406a4.png)
 
 
 ![image](https://user-images.githubusercontent.com/75703354/193467190-f3ea3780-2427-428f-be86-f80a2aa976cf.png)
